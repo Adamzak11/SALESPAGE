@@ -11,7 +11,7 @@ const L=new T.TextureLoader();const tex=n=>new Promise(ok=>L.load('t/'+n+'.png',
 function rr(w,h,rad){const p=new T.Shape(),x=-w/2,y=-h/2;p.moveTo(x+rad,y);p.lineTo(x+w-rad,y);p.quadraticCurveTo(x+w,y,x+w,y+rad);p.lineTo(x+w,y+h-rad);p.quadraticCurveTo(x+w,y+h,x+w-rad,y+h);p.lineTo(x+rad,y+h);p.quadraticCurveTo(x,y+h,x,y+h-rad);p.lineTo(x,y+rad);p.quadraticCurveTo(x,y,x+rad,y);return p}
 // satah lengkung bersudut bulat: alpha dalam tekstur kanvas
 function cardTex(img,w,h,rad,rim){const c=document.createElement('canvas');c.width=1024;c.height=Math.round(1024*h/w);const g=c.getContext('2d');const R=rad*1024/w,b=rim*1024/w;
- g.fillStyle='#c3de55';g.beginPath();g.roundRect(0,0,c.width,c.height,R);g.fill();g.save();g.beginPath();g.roundRect(b,b,c.width-2*b,c.height-2*b,R-b*.6);g.clip();g.drawImage(img,b,b,c.width-2*b,c.height-2*b);g.restore();
+ g.fillStyle='#ffec00';g.beginPath();g.roundRect(0,0,c.width,c.height,R);g.fill();g.save();g.beginPath();g.roundRect(b,b,c.width-2*b,c.height-2*b,R-b*.6);g.clip();g.drawImage(img,b,b,c.width-2*b,c.height-2*b);g.restore();
  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=16;return t}
 function card(t,{w=2.6,pos,side=-1,a0=80,a1=8,k=.35,rot=[0,0,0]}){const h=w*357/640,N=80,M=16;const g=new T.PlaneGeometry(w,h,N,M);const p=g.attributes.position;
  // lengkung: hujung dalam berserenjang dgn skrin, kemudian membuka menghadap kamera
@@ -34,7 +34,7 @@ window.build=async(cfg)=>{
  const back=new T.Mesh(new RoundedBoxGeometry(bw,lh,.09,6,.045),alu);back.position.y=lh/2;lid.add(back);
  const bez=new T.Mesh(new T.ShapeGeometry(rr(bw-.05,lh-.05,.1)),new T.MeshBasicMaterial({color:0x0b0c0b}));bez.position.set(0,lh/2,.0462);lid.add(bez);
  const sw=bw-.26,sh=lh-.3;const st=await tex('p1');const c=document.createElement('canvas');c.width=1200;c.height=Math.round(1200*sh/sw);const g=c.getContext('2d');
- const gr=g.createRadialGradient(600,c.height/2,40,600,c.height/2,760);gr.addColorStop(0,'#f4ffc4');gr.addColorStop(.35,'#c3de55');gr.addColorStop(1,'#33420f');g.fillStyle=gr;g.fillRect(0,0,c.width,c.height);
+ const gr=g.createRadialGradient(600,c.height/2,40,600,c.height/2,760);gr.addColorStop(0,'#fffde0');gr.addColorStop(.38,'#ffec00');gr.addColorStop(1,'#4a3f00');g.fillStyle=gr;g.fillRect(0,0,c.width,c.height);
  if(cfg.screen){const i=st.image,ih=c.width*i.height/i.width;g.fillStyle='#070707';g.fillRect(0,0,c.width,c.height);g.drawImage(i,0,(c.height-ih)/2,c.width,ih)}
  const ct=new T.CanvasTexture(c);ct.colorSpace=T.SRGBColorSpace;ct.anisotropy=16;
  const scr=new T.Mesh(new T.PlaneGeometry(sw,sh),new T.MeshBasicMaterial({map:ct}));scr.position.set(0,lh/2+.03,.048);lid.add(scr);lap.add(lid);
