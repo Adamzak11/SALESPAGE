@@ -165,11 +165,11 @@
 #mkp .count li+li b{font-size:clamp(38px,11vw,72px)}
 #mkp .count li>span{display:block;margin-top:8px;font-weight:600;font-size:16px;line-height:1.25}
 
-/* angka berpusing: setiap digit satu gegelung, berhenti dari kiri ke kanan */
+/* angka berpusing: laju dahulu, kemudian semua digit berhenti serentak */
 #mkp .roll .dg{position:relative;display:inline-block;margin:0;height:1em;line-height:1;font:inherit;vertical-align:baseline;clip-path:inset(.02em -.12em .02em -.12em)}
 #mkp .roll .dg{line-height:1em}
 #mkp .roll .dg>u{visibility:hidden;text-decoration:none}
-#mkp .roll .dg>s{position:absolute;left:0;right:0;top:0;text-decoration:none;text-align:center;transition:transform var(--t) cubic-bezier(.12,.75,.12,1) var(--w)}
+#mkp .roll .dg>s{position:absolute;left:0;right:0;top:0;text-decoration:none;text-align:center;transition:transform 4.4s cubic-bezier(.36,.44,.5,1)}
 #mkp .roll .dg s i{display:block;height:1em;font-style:normal}
 #mkp .roll.go .dg>s{transform:translateY(var(--to))}
 #mkp .roll .sr{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -222,6 +222,14 @@
 #mkp .fix span{align-self:start;color:var(--mist);font-size:16px;line-height:1.35}
 #mkp .fix em{font-style:normal;color:var(--neon);font-weight:700}
 
+/* support: tersangkut -> jadi */
+#mkp .help{display:grid;gap:44px;margin-top:32px;counter-reset:h}
+#mkp .help li{counter-increment:h;border-top:3px solid var(--ink);padding-top:16px}
+#mkp .help h3{font-size:27px}
+#mkp .help h3::before{content:counter(h) ". "}
+#mkp .help p{margin-top:8px;line-height:1.42;max-width:30em}
+#mkp .help .zoom{margin-top:18px;max-width:350px;border:2px solid var(--ink);border-radius:26px}
+
 /* isi kit */
 #mkp .kit .stage{margin-top:14px;padding-bottom:22px}
 #mkp .list{display:grid;gap:30px;margin-top:26px}
@@ -262,6 +270,7 @@
   #mkp .proof.main{grid-template-columns:1fr 1fr;gap:44px 56px;align-items:center}#mkp .main .a{grid-column:1/3}#mkp .main .a .big{max-width:15em}#mkp .main .zoom{max-width:340px;grid-column:1;grid-row:2/4}#mkp .main .b{display:contents}#mkp .main .tt{grid-column:2;grid-row:2/4;width:100%}#mkp .main .sub{grid-column:1/2;grid-row:4;margin:0}#mkp .main .cta{grid-column:2;grid-row:4;justify-self:center;margin:0}
   #mkp .proof.flip .zoom{order:-1}
   #mkp .proof .zoom{max-width:400px;justify-self:center}#mkp .proof.wide .zoom{max-width:none}
+  #mkp .help{grid-template-columns:1fr 1fr;gap:44px}#mkp .help li{display:grid;grid-template-rows:auto 1fr auto}#mkp #mk-support h2{max-width:15em}
   #mkp .voices{grid-template-columns:1fr 1fr;gap:44px}
   #mkp .fix{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}#mkp .fix li{grid-template-columns:150px 1fr}#mkp .fix img{width:150px;height:92px}
   #mkp .kit .kg{display:grid;grid-template-columns:1fr 1fr;gap:20px 44px;align-items:start}#mkp .kit .kg>*{margin-top:0}
@@ -389,7 +398,19 @@
     </div>
   </section>
 
-  <section class="sec dark kit" style="padding-top:0">
+  <section class="sec yel" id="mk-support">
+    <div class="w">
+      <h2>Mula-mula dia tersangkut. Sekarang dia pula ajar orang lain.</h2>
+      <p class="sub">Ini yang berlaku dalam Group Support, percuma bersama kit.</p>
+      <ol class="help">
+        <li><h3>Dia tanya, Adam tunjuk silapnya.</h3><p>“saya dah buat ikut step… sekali keluar org Len.” Adam balas dua minit kemudian, dan tunjuk apa yang tertinggal: gambar pada start frame.</p><button class="zoom" type="button"><img src="v5/support-tanya.webp" width="880" height="1912" loading="lazy" alt="Screenshot penuh Group Support Mamatkilat, 705 members: student tanya kenapa video keluar orang lain, Adam terangkan gambar kena dimasukkan pada start frame"></button></li>
+        <li><h3>Video dia jadi.</h3><p>“terima kasih atas tunjuk ajar.” Bila ahli lain tanya cara buat loghat dalam video tu, dia sendiri yang jawab.</p><button class="zoom" type="button"><img src="v5/support-jadi.webp" width="880" height="1912" loading="lazy" alt="Screenshot penuh Group Support Mamatkilat, 705 members: Adam ucap tahniah pada video student, student balas terima kasih atas tunjuk ajar dan ajar ahli lain"></button></li>
+      </ol>
+      <a class="cta" href="#bcl-payment-form">Saya nak belajar dengan support</a>
+    </div>
+  </section>
+
+  <section class="sec dark kit">
     <div class="w">
       <h2>Buka laptop atau phone, terus belajar.</h2>
       <p class="sub">ChatGPT untuk prompt, Flow untuk jana video, CapCut untuk gabung. Dari idea sampai siap untuk dipost.</p>
@@ -531,16 +552,19 @@
   lb.addEventListener('click',shut);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();if(e.key==='Tab'&&lb.classList.contains('open')){e.preventDefault();x.focus();}});
 
-  // angka berpusing bila masuk pandangan
-  if(!reduce&&'IntersectionObserver' in window)[].forEach.call(root.querySelectorAll('.roll'),function(b){
-    var t=b.textContent,k=0,out='<span class="sr">'+t+'</span><span aria-hidden="true">';
-    t.split('').forEach(function(ch){
-      if(!/\d/.test(ch)){out+=ch;return;}
-      var n=10*(k+1)+(+ch),s='';for(var i=0;i<=n;i++)s+='<i>'+(ch==='1'?1:i%10)+'</i>';
-      out+='<span class="dg" style="--to:-'+n+'em;--t:'+(1.5+k*.35)+'s;--w:'+k*.08+'s"><u>'+ch+'</u><s>'+s+'</s></span>';k++;});
-    b.innerHTML=out+'</span>';
-    new IntersectionObserver(function(es,o){if(es[es.length-1].isIntersecting){b.classList.add('go');o.disconnect();}},{threshold:.7,rootMargin:'0px 0px -12% 0px'}).observe(b);
-  });
+  // angka berpusing bila masuk pandangan: kedua-dua nombor mula dan berhenti serentak
+  var cnt=root.querySelector('.count');
+  if(!reduce&&'IntersectionObserver' in window){
+    var rolls=[].slice.call(cnt.querySelectorAll('.roll')),k=0;
+    rolls.forEach(function(b){
+      var t=b.textContent,out='<span class="sr">'+t+'</span><span aria-hidden="true">';
+      t.split('').forEach(function(ch){
+        if(!/\d/.test(ch)){out+=ch;return;}
+        var n=100+10*(k++%3)+(+ch),s='';for(var i=0;i<=n;i++)s+='<i>'+(ch==='1'?1:i%10)+'</i>';
+        out+='<span class="dg" style="--to:-'+n+'em"><u>'+ch+'</u><s>'+s+'</s></span>';});
+      b.innerHTML=out+'</span>';});
+    new IntersectionObserver(function(es,o){if(es[es.length-1].isIntersecting){rolls.forEach(function(b){b.classList.add('go');});o.disconnect();}},{threshold:.6,rootMargin:'0px 0px -8% 0px'}).observe(cnt);
+  }
 
   // tonton drama: player rasmi TikTok dalam page; kalau gagal, link biasa ke TikTok
   var tt=root.querySelector('.play[data-tt]');
