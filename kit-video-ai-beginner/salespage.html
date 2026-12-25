@@ -1,23 +1,19 @@
-<!-- Salespage Kit Video AI (Beginner) v4, untuk BCL Custom HTML. Semua gaya terkurung dalam #mkp supaya tak ganggu borang BCL. -->
+<!-- Salespage Kit Video AI (Beginner) v5, untuk BCL Custom HTML. Semua gaya terkurung dalam #mkp supaya tak ganggu borang BCL. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Montserrat:wght@400;800&display=swap">
 <style>
-#mkp{
-  --ink:#0a0a0a;--char:#050505;--paper:#fff;--neon:#ffec00;--white:#fff;--glow:0 0 10px rgba(255,236,0,.55),0 0 34px rgba(255,236,0,.35);
-  --moss:#3a3a3a;--mist:#cfcfcf;--line:rgba(0,0,0,.2);--lineD:rgba(255,255,255,.2);
-  --disp:"Bricolage Grotesque","Arial Black",sans-serif;--body:"Barlow",Arial,sans-serif;
-  width:100%;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--body);-webkit-text-size-adjust:100%;text-align:left}
+#mkp{--ink:#0a0a0a;--char:#050505;--paper:#fff;--neon:#ffec00;--white:#fff;--glow:0 0 10px rgba(255,236,0,.55),0 0 34px rgba(255,236,0,.35);--moss:#3a3a3a;--mist:#cfcfcf;--line:rgba(0,0,0,.2);--lineD:rgba(255,255,255,.2);--disp:"Bricolage Grotesque","Arial Black",sans-serif;--body:"Barlow",Arial,sans-serif;width:100%;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--body);-webkit-text-size-adjust:100%;text-align:left}
 #mkp *,#mkp *::before,#mkp *::after{box-sizing:border-box}
 #mkp h1,#mkp h2,#mkp h3,#mkp p,#mkp ul,#mkp ol,#mkp figure,#mkp blockquote{margin:0;padding:0}
 #mkp ul,#mkp ol{list-style:none}
 #mkp img{display:block;max-width:100%;height:auto}
 #mkp a{color:inherit}
 #mkp button{font:inherit;color:inherit}
-#mkp a:focus-visible,#mkp button:focus-visible,#mkp summary:focus-visible,#mkp .rail:focus-visible{outline:3px solid #000;outline-offset:2px;box-shadow:0 0 0 7px var(--neon)}
+#mkp a:focus-visible,#mkp button:focus-visible,#mkp summary:focus-visible{outline:3px solid #000;outline-offset:2px;box-shadow:0 0 0 7px var(--neon)}
 #mkp .w{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
 #mkp .sec{padding:62px 0}
-#mkp h1,#mkp h2,#mkp h3,#mkp .num{font-family:var(--disp);font-weight:800;color:inherit;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+#mkp h1,#mkp h2,#mkp h3{font-family:var(--disp);font-weight:800;color:inherit;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
 #mkp h1{font-size:clamp(46px,12.6vw,88px);letter-spacing:-.045em;line-height:.95}
 #mkp h2{font-size:clamp(35px,9.2vw,60px)}
 #mkp h3{font-size:23px;letter-spacing:-.02em;line-height:1.12}
@@ -25,31 +21,18 @@
 #mkp .hl{background:var(--neon);color:var(--ink);padding:0 .14em;border-radius:.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 #mkp .dark{background:var(--char);color:var(--white)}
 #mkp .dark .sub{color:var(--mist)}
-
 #mkp h1 .hl{display:inline-block;margin-top:.1em;padding:.02em .14em .1em}
 #mkp details a,#mkp .note a{text-decoration:underline;text-underline-offset:3px}
-
-/* butang */
 #mkp .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:14px 26px;border-radius:14px;background:var(--ink);color:var(--white);font-weight:700;font-size:20px;line-height:1.15;text-decoration:none;text-align:center;transition:transform .15s}
 #mkp .cta:hover{transform:translateY(-2px)}
 #mkp .cta:active{transform:translateY(1px)}
 #mkp .cta.neon{background:var(--neon);color:var(--ink);box-shadow:var(--glow)}
-#mkp .dark h1,#mkp .dark h2,#mkp .cob h2{text-shadow:0 0 26px rgba(255,255,255,.38)}
+#mkp .dark h1,#mkp .dark h2{text-shadow:0 0 26px rgba(255,255,255,.38)}
 #mkp h1 .hl{text-shadow:none;box-shadow:var(--glow)}
 #mkp .cta svg{width:20px;height:20px;flex:none;fill:currentColor}
-
-/* atas */
 #mkp .warn{background:var(--neon);color:var(--ink);padding:11px 20px;font-size:15px;line-height:1.4;text-align:center}
-#mkp .hero{position:relative;padding:22px 0 0}
-#mkp .logo{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:17px}
-#mkp .logo svg{width:20px;height:20px;fill:var(--neon)}
-#mkp .hero h1{margin-top:26px}
-#mkp .hero .sub{margin-top:18px;color:var(--mist);font-size:19px;line-height:1.45}
-#mkp .hero .cta{margin-top:24px}
-#mkp .terms{text-wrap:balance;margin-top:14px;font-size:16px;font-weight:600;color:var(--white)}
 #mkp .stage{position:relative;margin-top:26px;padding:0 6px 40px}
 #mkp .stage::before{content:"";position:absolute;inset:6% -10% 0;background:radial-gradient(closest-side,rgba(255,236,0,.34),rgba(255,236,0,.1) 60%,transparent)}
-/* video panduan keluar dari laptop: setiap lapisan bermula di tengah skrin, kemudian terbang ke tempatnya */
 #mkp .pop{position:relative;width:100%;max-width:560px;margin:0 auto;aspect-ratio:11/10}
 #mkp .pop span{position:absolute;display:block}
 #mkp .pop img{width:100%}
@@ -64,69 +47,6 @@
 #mkp .inbox li{padding:0 6px;font-size:16px;font-weight:600;line-height:1.25}
 #mkp .inbox li+li{border-left:1px solid var(--lineD)}
 #mkp .inbox b{display:block;color:var(--neon);font:800 30px/1.1 var(--disp);letter-spacing:-.03em}
-
-/* hasil pembeli */
-#mkp .rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px 0 0;padding:0 20px 8px;scroll-padding:0 20px;scrollbar-width:none}
-#mkp .rail::-webkit-scrollbar{display:none}
-#mkp .rail>*{scroll-snap-align:start;flex:none}
-#mkp .clip{width:min(66vw,250px)}
-#mkp .zoom{display:block;position:relative;width:100%;padding:0;border:0;background:#1a1a1a;border-radius:16px;overflow:hidden;cursor:zoom-in}
-#mkp .clip .zoom{aspect-ratio:2/3}
-#mkp .clip .zoom img{position:absolute;max-width:none;height:auto}
-#mkp .clip p,#mkp .wide p{margin-top:12px;font-size:17px;line-height:1.35;font-weight:600}
-#mkp .clip small,#mkp .wide small{display:block;margin-top:4px;font-size:15px;color:var(--moss);font-weight:500}
-#mkp .wides{display:grid;gap:26px;margin-top:30px}
-#mkp .wide .zoom img{width:100%;aspect-ratio:16/9;object-fit:cover}
-
-/* cerita utama */
-#mkp .yel{background:var(--neon);color:var(--char)}
-#mkp .big{font:800 clamp(34px,9vw,58px)/1.04 var(--disp);letter-spacing:-.035em;text-wrap:balance}
-#mkp .yel .who{margin-top:16px;font-weight:600}
-#mkp .yel .zoom{margin-top:28px;max-width:560px;background:#fff}
-#mkp .yel .zoom img{width:100%}
-#mkp .yel .cta{margin-top:28px}
-
-/* langkah */
-#mkp .steps{margin-top:34px;border-top:2px solid var(--ink)}
-#mkp .steps li{display:grid;grid-template-columns:54px 1fr auto;align-items:start;gap:4px 10px;padding:20px 0;border-bottom:1px solid var(--line)}
-#mkp .steps .num{font-size:42px;line-height:.9}
-#mkp .steps p{grid-column:2/4;color:var(--moss);line-height:1.4}
-#mkp .tool{font-weight:700;font-size:15px;line-height:1;padding:7px 10px;border-radius:8px;background:var(--ink);color:var(--neon)}
-
-/* silibus */
-#mkp .track{margin-top:36px}
-#mkp .track>h3{display:flex;align-items:center;gap:10px;font-size:25px}
-#mkp .track>h3::before{content:"";width:16px;height:16px;border-radius:4px;background:var(--c);box-shadow:inset 0 0 0 3px var(--neon),0 0 12px rgba(255,236,0,.6)}
-#mkp .track ol{margin-top:12px}
-#mkp .track li{display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--lineD)}
-#mkp .track li img{width:128px;height:72px;object-fit:cover;border-radius:9px}
-#mkp .track li b{display:block;font-size:18px;line-height:1.22;font-weight:600}
-#mkp .track li span{font-size:15px;color:var(--mist)}
-#mkp .mid{margin-top:38px}
-
-/* isi pakej */
-#mkp .lav{background:var(--paper)}
-#mkp .got{display:grid;gap:44px;margin-top:34px}
-#mkp .got figure{border-radius:20px;overflow:hidden;background:var(--char)}
-#mkp .got figure img{width:100%}
-#mkp .got .phone{height:340px;display:flex;justify-content:center;background:var(--char);padding:34px 0 0}
-#mkp .got .phone img{width:230px;height:auto;align-self:flex-start;border-radius:22px 22px 0 0}
-#mkp .got h3{margin-top:20px;font-size:29px}
-#mkp .got p{margin-top:8px;max-width:32em}
-
-/* chat pembeli */
-#mkp .chats{background:var(--neon)}
-#mkp .chat{width:min(80vw,320px);display:flex;flex-direction:column;background:var(--white);border-radius:18px;overflow:hidden}
-#mkp .chat .zoom{height:178px;border-radius:0;background:#ececec}
-#mkp .chat .zoom img{width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 0)}
-#mkp .chat .zoom.fit img{object-fit:contain;padding:0 10px;object-position:50% 50%}
-#mkp .chat blockquote{padding:18px 18px 0;font-size:18px;line-height:1.42;font-weight:500;overflow-wrap:anywhere}
-#mkp .chat p{margin-top:auto;padding:14px 18px 18px;font-size:15px;color:var(--moss);font-weight:600}
-#mkp .hint{margin-top:16px;font-size:16px;font-weight:600;color:var(--ink)}
-
-/* bonus */
-#mkp .cob{background:var(--char);color:var(--white)}
-#mkp .cob .sub{color:var(--mist)}
 #mkp .gifts{display:grid;gap:14px;margin-top:32px}
 #mkp .gift{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;padding:14px;border-radius:20px;background:#101010;color:var(--white);border:2px solid var(--neon);box-shadow:0 0 18px rgba(255,236,0,.28)}
 #mkp .gift>img,#mkp .duo img{width:100%;height:150px;object-fit:cover;object-position:50% 0;border-radius:12px}
@@ -137,8 +57,6 @@
 #mkp .duo img{height:250px}
 #mkp .duo figcaption{margin-top:8px;font-size:15px;font-weight:600;color:var(--mist)}
 #mkp .duo .land{object-position:50% 50%}
-
-/* tawaran */
 #mkp .offer{background:var(--neon)}
 #mkp .deal{margin-top:32px;background:var(--char);color:var(--white);border-radius:26px;padding:26px 22px 28px}
 #mkp .boxart{width:100%;border-radius:16px;margin-bottom:12px}
@@ -151,16 +69,12 @@
 #mkp .plus svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--neon);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 #mkp .deal .cta{width:100%;margin-top:26px}
 #mkp .fine{margin-top:14px;font-size:16px;line-height:1.45;color:var(--mist)}
-
-/* lepas bayar */
 #mkp .after{margin-top:30px;counter-reset:a}
 #mkp .after li{counter-increment:a;display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:20px;font-weight:600;line-height:1.25}
 #mkp .after li::before{content:counter(a);flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--neon);font:800 20px/1 var(--disp)}
 #mkp .note{margin-top:28px;padding:20px;border-radius:18px;background:var(--neon)}
 #mkp .note p+p{margin-top:10px}
 #mkp .note a{font-weight:700}
-
-/* soalan */
 #mkp .faq{border-top:1px solid var(--line)}
 #mkp .faq h2{margin-bottom:24px}
 #mkp details{border-top:1px solid var(--line)}
@@ -170,64 +84,378 @@
 #mkp summary::after{content:"+";flex:none;font:700 30px/1 var(--disp)}
 #mkp details[open] summary::after{content:"–"}
 #mkp details p{padding:0 34px 20px 0;color:var(--moss)}
-
 #mkp .end{padding:76px 0 60px;text-align:center}
 #mkp .end .cta{margin-top:26px}
 #mkp .end p{margin:18px auto 0;max-width:30em;color:var(--mist);font-weight:600}
-
-/* bar beli */
 #mkp .bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--char);color:var(--white);border-top:2px solid var(--neon);box-shadow:0 0 22px rgba(255,236,0,.35);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
 #mkp .bar.show{transform:none;visibility:visible}
 #mkp .bar b{display:block;font:800 25px/1.05 var(--disp);letter-spacing:-.03em;color:var(--neon)}
 #mkp .bar span{font-size:14px;color:var(--mist)}
 #mkp .bar .cta{min-height:50px;padding:10px 20px;font-size:18px}
-
-/* besarkan gambar */
 #mkp .lb{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:20px 14px 84px;background:rgba(0,0,0,.94)}
 #mkp .lb.open{display:flex}
 #mkp .lb img{max-height:100%;width:auto;border-radius:10px;object-fit:contain}
 #mkp .lb button{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);min-height:48px;padding:8px 34px;border:0;border-radius:10px;background:var(--neon);color:var(--ink);font-weight:700;cursor:pointer}
-
-@media(max-width:390px){#mkp .inbox b{font-size:25px}#mkp .inbox li{padding:0 3px;font-size:15px}}
-@media(max-width:560px){#mkp .cta{width:100%}#mkp .bar .cta{width:auto}}
+#mkp .scene{position:relative;background:#050505;color:#fff;overflow:hidden}
+#mkp .shot{position:relative;height:clamp(250px,40svh,380px);overflow:hidden}
+#mkp .shot>img{width:100%;height:100%;object-fit:cover;object-position:50% 9%;transform-origin:52% 34%;animation:mk-push 14s ease-out both}
+#mkp .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(#0506 0,#05050500 24%,#05050500 48%,#050505d9 84%,#050505)}
+#mkp .shot i{position:absolute;z-index:2;left:0;right:0;height:50.5%;background:#050505;animation:mk-lid 1.1s cubic-bezier(.7,0,.2,1) .15s both}
+#mkp .shot i:first-of-type{top:0;transform-origin:50% 0}
+#mkp .shot i:last-of-type{bottom:0;transform-origin:50% 100%}
+#mkp .scene .logo{position:absolute;z-index:3;top:16px;left:20px;text-shadow:0 1px 8px #000}
+#mkp .cred{position:absolute;z-index:1;left:20px;right:20px;bottom:64px;font-size:15px;font-weight:600;line-height:1.3;text-shadow:0 1px 6px #000,0 0 2px #000}
+#mkp .say{position:relative;z-index:2;margin-top:-50px;padding-bottom:44px}
+#mkp .say h1{font-size:clamp(36px,10.3vw,82px);text-wrap:wrap;line-height:1}
+#mkp .say .sub{color:#dcdcdc;font-size:19px;line-height:1.42}
+#mkp .say .cta{margin-top:22px;position:relative;overflow:hidden}
+#mkp .say .cta::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.85) 50%,transparent 60%);transform:translateX(-110%);animation:mk-sweep 1s ease-out 1.7s 1}
+#mkp .fan{display:none}
+@keyframes mk-push{from{transform:scale(1.16)}to{transform:scale(1)}}
+@keyframes mk-lid{to{transform:scaleY(0)}}
+@keyframes mk-sweep{to{transform:translateX(110%)}}
+#mkp .logo{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:17px}
+#mkp .logo svg{width:20px;height:20px;fill:var(--neon)}
+#mkp .terms{text-wrap:balance;margin-top:14px;font-size:16px;font-weight:600}
+#mkp .kit .inbox b{white-space:nowrap;font-size:25px}
+#mkp .kit .inbox li{padding:0 4px}
+#mkp .cred a{display:inline-block;padding:12px 4px;margin:-12px -4px;text-decoration:underline;text-underline-offset:3px;color:var(--neon)}
+#mkp .tt{max-width:340px;margin:0 auto;scroll-margin-top:20px}
+#mkp .play,#mkp .tt iframe{display:block;position:relative;width:100%;aspect-ratio:9/16;border:0;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 0 0 2px var(--neon),var(--glow)}
+#mkp .play img{width:100%;height:100%;object-fit:cover}
+#mkp .play span{position:absolute;left:14%;right:14%;top:54%;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:12px;background:var(--neon);color:var(--ink);font-weight:700;font-size:19px}
+#mkp .play svg{width:22px;height:22px;fill:currentColor}
+#mkp .tt figcaption{margin-top:14px;text-align:center;font-size:16px;color:var(--mist)}
+#mkp .tt figcaption a{color:var(--neon);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#mkp .count{background:var(--neon);padding:26px 0}
+#mkp .count ul{display:grid;grid-template-columns:1.35fr 1fr;gap:4px 18px;align-items:end}
+#mkp .count b{display:block;font:800 clamp(52px,16.5vw,104px)/.9 var(--disp);letter-spacing:-.04em}
+#mkp .count li+li b{font-size:clamp(38px,11vw,72px)}
+#mkp .count li>span{display:block;margin-top:8px;font-weight:600;font-size:16px;line-height:1.25}
+#mkp .roll .dg{position:relative;display:inline-block;margin:0;height:1em;line-height:1;font:inherit;vertical-align:baseline;clip-path:inset(.02em -.12em .02em -.12em)}
+#mkp .roll .dg{line-height:1em}
+#mkp .roll .dg>u{visibility:hidden;text-decoration:none}
+#mkp .roll .dg>s{position:absolute;left:0;right:0;top:0;text-decoration:none;text-align:center;transition:transform 4.4s cubic-bezier(.36,.44,.5,1)}
+#mkp .roll .dg s i{display:block;height:1em;font-style:normal}
+#mkp .roll.go .dg>s{transform:translateY(var(--to))}
+#mkp .roll .sr{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#mkp .proof{display:grid;gap:30px}
+#mkp .zoom{display:block;position:relative;width:100%;padding:0;border:0;background:#1a1a1a;border-radius:18px;overflow:hidden;cursor:zoom-in}
+#mkp .zoom img{width:100%}
+#mkp .proof .zoom{border:2px solid var(--neon);box-shadow:var(--glow)}
+#mkp .big{font:800 clamp(35px,9.4vw,60px)/1.03 var(--disp);letter-spacing:-.035em;text-wrap:balance}
+#mkp .who{margin-top:14px;font-weight:600;font-size:16px}
+#mkp .dark .who{color:var(--mist)}
+#mkp .proof .sub{margin-top:20px}
+#mkp .proof .cta,#mkp .yel .cta{margin-top:26px}
+#mkp .yel{background:var(--neon);color:var(--char)}
+#mkp .yel .zoom{background:#fff}
+#mkp .flow{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding:26px calc(50% - 128px) 14px;perspective:900px;scrollbar-width:none}
+#mkp .flow::-webkit-scrollbar{display:none}
+#mkp .flow figure{flex:none;width:256px;scroll-snap-align:center;transform-style:preserve-3d}
+#mkp .flow .zoom{aspect-ratio:2/3;box-shadow:0 18px 40px rgba(0,0,0,.6);will-change:transform}
+#mkp .flow .zoom img{height:100%;object-fit:cover}
+#mkp .flow .on .zoom{box-shadow:0 0 0 2px var(--neon),var(--glow)}
+#mkp .flow figcaption{padding:18px 6px 0;text-align:center;font-weight:600;font-size:18px;line-height:1.32;opacity:.25;transition:opacity .25s}
+#mkp .flow .on figcaption{opacity:1}
+#mkp .flow small{display:block;margin-top:4px;font-size:15px;color:var(--mist);font-weight:500}
+#mkp .voices{display:grid;gap:30px;margin-top:34px}
+#mkp .voice{border-top:3px solid var(--ink);padding-top:16px}
+#mkp .voice h3{font-size:28px}
+#mkp .voice blockquote{margin-top:10px;font-size:19px;line-height:1.45}
+#mkp .voice mark{background:var(--neon);color:inherit;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#mkp .voice .zoom{margin-top:16px;max-width:300px;border-radius:14px;border:1px solid var(--line);background:#ececec}
+#mkp .voice .zoom.land{max-width:none}
+#mkp .voice p{margin-top:10px;font-size:15px;font-weight:600;color:var(--moss)}
+#mkp .also{margin-top:40px;border-top:1px solid var(--line)}
+#mkp .also li{border-bottom:1px solid var(--line)}
+#mkp .also button{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;min-height:60px;padding:12px 0;border:0;background:none;text-align:left;cursor:zoom-in;font-size:18px;line-height:1.3;font-weight:600}
+#mkp .also button::before{content:none}
+#mkp .also small{flex:none;font-size:15px;color:var(--moss);font-weight:500;text-align:right}
+#mkp .also img{display:none}
+#mkp .fix{margin-top:30px;border-top:1px solid var(--lineD)}
+#mkp .fix li{display:grid;grid-template-columns:118px 1fr;gap:6px 16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--lineD)}
+#mkp .fix img{width:118px;height:74px;object-fit:cover;border-radius:9px;grid-row:1/3}
+#mkp .fix b{align-self:end;font-size:19px;line-height:1.2;font-weight:700}
+#mkp .fix span{align-self:start;color:var(--mist);font-size:16px;line-height:1.35}
+#mkp .fix em{font-style:normal;color:var(--neon);font-weight:700}
+#mkp .adam{background:var(--neon);color:var(--ink);overflow:hidden}
+#mkp .poster{position:relative;max-width:560px;margin:0 auto;padding-top:min(33vw,184px)}
+#mkp .bolt{position:absolute;left:50%;top:3%;height:97%;width:98%;transform:translateX(-50%) rotate(6deg);fill:#fff;filter:drop-shadow(0 0 26px rgba(255,255,255,.9))}
+#mkp .me{position:relative;width:76%;margin:0 auto;container-type:inline-size}
+#mkp .plate{position:absolute;left:50%;top:72%;padding:.42em .95em .5em .6em;border-left:.26em solid var(--neon);border-radius:.1em .3em .3em .1em;background:rgba(12,12,12,.74);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);color:#fff;font:400 17px/1.15 Montserrat,sans-serif;font-size:5.5cqw;white-space:nowrap}
+#mkp .plate b{display:block;font-weight:800;font-size:1.32em;letter-spacing:.07em;text-transform:uppercase}
+#mkp .plate span{display:block;margin-top:.12em;font-size:.86em;letter-spacing:.09em}
+#mkp .kplus{position:absolute;inset:0;container-type:inline-size;filter:blur(1.6px)}
+#mkp .kplus b,#mkp .kplus span{position:absolute;background:linear-gradient(180deg,#8d8d86,#0a0a0a 88%);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:var(--disp);font-weight:800;line-height:.9;letter-spacing:-.05em}
+#mkp .kplus b{left:0;right:0;top:20px;text-align:center;font-size:250px;font-size:62cqw}
+#mkp .kplus span{right:5%;top:calc(20px + 48.5cqw);font-size:30px;font-size:7.3cqw;letter-spacing:-.03em;padding-bottom:.1em}
+#mkp .ramai{position:absolute;left:50%;bottom:0;width:100vw;height:57%;transform:translateX(-50%)}
+#mkp .ramai img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+#mkp .me img{width:100%;filter:drop-shadow(0 0 1.5px #ffec00) drop-shadow(0 0 16px rgba(255,236,0,.75))}
+#mkp .intro{position:relative;background:var(--char);color:#fff;padding:38px 0 62px}
+#mkp .intro h2{font-size:clamp(30px,8.6vw,36px)}
+#mkp .intro .sub{color:var(--mist)}
+#mkp .intro .cta{margin-top:26px}
+#mkp .adam.pre .bolt{clip-path:inset(0 0 100% 0)}
+#mkp .adam.pre .me{transform:translateY(38%);opacity:0}
+#mkp .adam.hit .bolt{animation:mk-bolt .8s cubic-bezier(.3,0,.1,1) both}
+#mkp .adam.hit .me{animation:mk-hero .9s cubic-bezier(.16,1,.3,1) .22s both}
+#mkp .bolt{opacity:0}
+#mkp .adam.pre .kplus,#mkp .adam.pre .plate{opacity:0}
+#mkp .adam.hit .kplus{animation:mk-k .8s ease-out .3s both}
+#mkp .adam.hit .plate{animation:mk-plate .6s cubic-bezier(.16,1,.3,1) .95s both}
+#mkp .adam.pre .ramai img{opacity:0}
+#mkp .adam.hit .ramai img{animation:mk-ramai .7s ease-out 1.5s both}
+#mkp .adam.hit .ramai img:nth-child(2){animation-delay:1.1s}
+#mkp .adam.hit .ramai img:nth-child(3){animation-delay:.7s}
+@keyframes mk-ramai{from{opacity:0;transform:translateY(7%)}to{opacity:1;transform:none}}
+@keyframes mk-k{from{opacity:0;filter:blur(18px)}to{opacity:1;filter:blur(1.6px)}}
+@keyframes mk-plate{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0)}}
+@keyframes mk-bolt{0%{clip-path:inset(0 0 100% 0)}45%{clip-path:inset(0);opacity:1}60%{opacity:.35}72%{opacity:1}100%{clip-path:inset(0);opacity:0}}
+@keyframes mk-hero{from{transform:translateY(38%);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
+#mkp #mk-support .cta{margin-top:32px}
+#mkp .help{display:grid;gap:44px;margin-top:32px;counter-reset:h}
+#mkp .help li{counter-increment:h;border-top:3px solid var(--ink);padding-top:16px}
+#mkp .help h3{font-size:27px}
+#mkp .help h3::before{content:counter(h) ". "}
+#mkp .help p{margin-top:8px;line-height:1.42;max-width:30em}
+#mkp .help .zoom{margin-top:18px;max-width:350px;border:2px solid var(--ink);border-radius:26px}
+#mkp .kit .stage{margin-top:14px;padding-bottom:22px}
+#mkp .list{display:grid;gap:30px;margin-top:26px}
+#mkp .list h3{color:var(--neon);font-size:25px}
+#mkp .list ol{margin-top:10px}
+#mkp .list li{display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--lineD);font-weight:600;line-height:1.3}
+#mkp .list li span{flex:none;width:52px;color:var(--mist);font-weight:500}
+#mkp .ebook{display:grid;grid-template-columns:118px 1fr;gap:18px;align-items:center;margin-top:34px;padding-top:26px;border-top:1px solid var(--lineD)}
+#mkp .ebook img{border-radius:12px}
+#mkp .ebook p{margin-top:8px;color:var(--mist);font-size:17px;line-height:1.42}
+#mkp .kit .cta{margin-top:30px}
+#mkp .g705{margin-top:12px;border-radius:9px;width:100%}
+#mkp .fine b{color:var(--white)}
+#mkp .end{position:relative;overflow:hidden;padding:0 0 60px}
+#mkp .end .bg{position:relative;height:330px;margin-bottom:-60px}
+#mkp .end .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+#mkp .end .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(#050505,#05050540 30%,#05050555 55%,#050505 98%)}
+#mkp .end .w{position:relative}
 @media(min-width:760px){
-  #mkp .sec{padding:104px 0}
-  #mkp .hero{padding-top:28px}
-  #mkp .hgrid{display:grid;grid-template-columns:.95fr 1.05fr;gap:16px;align-items:center;max-width:1080px;margin:0 auto;padding-bottom:64px}
-  #mkp .hero h1{font-size:clamp(56px,8vw,88px)}
-  #mkp .stage{padding:0;margin-top:20px}
-  #mkp .rail{max-width:1080px;margin-left:auto;margin-right:auto}
-  #mkp .clips{overflow:visible}#mkp .clips .clip{flex:1;width:auto}
-  #mkp .wides{grid-template-columns:1fr 1fr}
-  #mkp .story{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}#mkp .yel .zoom{margin-top:0}
-  #mkp .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px}
-  #mkp .steps li{grid-template-columns:1fr auto;border:0;align-content:start;padding-top:24px}#mkp .steps .num{font-size:60px}#mkp .steps .num+h3{grid-row:2;grid-column:1/3;margin-top:10px}#mkp .steps p{grid-column:1/3}#mkp .steps .tool{grid-row:1;grid-column:2}
-  #mkp .tracks{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}#mkp .track.adv{grid-row:1/3;grid-column:2}
-  #mkp .got{grid-template-columns:1fr 1fr;gap:32px}#mkp .got figure{height:460px}#mkp .got figure img{object-fit:cover;height:100%}#mkp .got .phone{height:460px}#mkp .got .phone img{height:auto;width:280px}
-  #mkp .gifts{grid-template-columns:repeat(3,1fr);gap:18px}#mkp .gift{grid-template-columns:1fr;align-content:start;padding:18px}#mkp .gift>img{height:210px}
-  #mkp .gift.tall{grid-column:1/4;grid-template-columns:1.2fr 1fr;align-items:center;gap:32px}#mkp .duo img{height:320px}
-  #mkp .deal{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:36px;padding:36px;align-items:center}#mkp .boxart{margin:0}#mkp .price{margin-top:0;font-size:78px}
-  #mkp .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}#mkp .note{margin-top:0}
-  #mkp .faq .w{display:grid;grid-template-columns:.7fr 1.3fr;gap:52px}
-  #mkp .bar{justify-content:center;gap:40px}
+#mkp .scene{padding:26px 0 64px}
+#mkp .scene .in{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;max-width:1080px;margin:0 auto}
+#mkp .scene .logo{position:static;grid-column:1/3;padding:0 20px}
+#mkp .say{margin:0;padding-bottom:0;order:1}
+#mkp .say h1{font-size:clamp(50px,6.9vw,80px)}
+#mkp .shot{order:2;height:600px;overflow:visible;perspective:1300px}
+#mkp .shot>img{position:absolute;z-index:2;left:21%;top:26px;width:58%;height:auto;aspect-ratio:556/900;border-radius:18px;object-position:50% 50%;box-shadow:0 0 0 2px var(--neon),var(--glow),0 30px 60px #000;animation:mk-rise 1.1s cubic-bezier(.16,1,.3,1) .2s both}
+#mkp .shot::after,#mkp .shot i{display:none}
+#mkp .cred{z-index:3;left:14%;right:14%;bottom:0;text-align:center}
+#mkp .fan{display:block}
+#mkp .fan img{position:absolute;width:40%;border-radius:14px;aspect-ratio:2/3;object-fit:cover;filter:brightness(.72);animation:mk-fan 1.1s cubic-bezier(.16,1,.3,1) .55s both}
+#mkp .fan img:nth-child(1){left:-4%;top:40px;--t:rotateY(34deg) rotate(-7deg);--o:60%}
+#mkp .fan img:nth-child(2){right:-4%;top:40px;--t:rotateY(-34deg) rotate(7deg);--o:-60%}
+#mkp .fan img:nth-child(3){left:3%;top:300px;width:34%;--t:rotateY(30deg) rotate(5deg);--o:60%}
+#mkp .fan img:nth-child(4){right:3%;top:300px;width:34%;--t:rotateY(-30deg) rotate(-5deg);--o:-60%}
+#mkp .count ul{grid-template-columns:auto auto auto;justify-content:space-between}
+#mkp .proof{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+#mkp .proof.main{grid-template-columns:1fr 1fr;gap:44px 56px;align-items:center}
+#mkp .main .a{grid-column:1/3}
+#mkp .main .a .big{max-width:15em}
+#mkp .main .zoom{max-width:340px;grid-column:1;grid-row:2/4}
+#mkp .main .b{display:contents}
+#mkp .main .tt{grid-column:2;grid-row:2/4;width:100%}
+#mkp .main .sub{grid-column:1/2;grid-row:4;margin:0}
+#mkp .main .cta{grid-column:2;grid-row:4;justify-self:center;margin:0}
+#mkp .proof.flip .zoom{order:-1}
+#mkp .proof .zoom{max-width:400px;justify-self:center}
+#mkp .proof.wide .zoom{max-width:none}
+#mkp .adam{background:linear-gradient(90deg,var(--neon) 52%,var(--char) 52%);display:grid;grid-template-columns:52% 48%;align-items:end}
+#mkp .poster{width:100%;max-width:560px;padding-top:min(17vw,184px)}
+#mkp .ramai{width:max(100%,52vw)}
+#mkp .intro h2{font-size:clamp(30px,4vw,50px)}
+#mkp .intro{align-self:center;padding:60px 0}
+#mkp .intro .w{max-width:540px;margin:0;padding-left:52px}
+#mkp .help{grid-template-columns:1fr 1fr;gap:44px}
+#mkp .help li{display:grid;grid-template-rows:auto 1fr auto}
+#mkp #mk-support h2{max-width:15em}
+#mkp .voices{grid-template-columns:1fr 1fr;gap:44px}
+#mkp .fix{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+#mkp .fix li{grid-template-columns:150px 1fr}
+#mkp .fix img{width:150px;height:92px}
+#mkp .kit .kg{display:grid;grid-template-columns:1fr 1fr;gap:20px 44px;align-items:start}
+#mkp .kit .kg>*{margin-top:0}
+#mkp .list{grid-template-columns:1fr}
+#mkp .ebook{grid-template-columns:190px 1fr;max-width:760px}
+#mkp .end .bg{height:460px;margin-bottom:-130px}
+#mkp .end .bg img{width:640px;margin:0 auto;object-position:50% 24%;-webkit-mask:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent);mask:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent)}
 }
-@media(prefers-reduced-motion:reduce){#mkp *{transition:none!important;animation:none!important}}
+@keyframes mk-rise{from{transform:translateY(60px) scale(.9);opacity:0}}
+@keyframes mk-fan{from{transform:translateX(var(--o)) scale(.8);opacity:0}to{transform:var(--t);opacity:1}}
+#mkp .fan img{transform:var(--t)}
+@media(max-width:390px){
+#mkp .inbox b{font-size:25px}
+#mkp .inbox li{padding:0 3px;font-size:15px}
+}
+@media(max-width:560px){
+#mkp .cta{width:100%}
+#mkp .bar .cta{width:auto}
+}
+@media(min-width:760px){
+#mkp .sec{padding:104px 0}
+#mkp .gifts{grid-template-columns:repeat(3,1fr);gap:18px}
+#mkp .gift{grid-template-columns:1fr;align-content:start;padding:18px}
+#mkp .gift>img{height:210px}
+#mkp .gift.tall{grid-column:1/4;grid-template-columns:1.2fr 1fr;align-items:center;gap:32px}
+#mkp .duo img{height:320px}
+#mkp .deal{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:36px;padding:36px;align-items:center}
+#mkp .boxart{margin:0}
+#mkp .price{margin-top:0;font-size:78px}
+#mkp .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+#mkp .note{margin-top:0}
+#mkp .faq .w{display:grid;grid-template-columns:.7fr 1.3fr;gap:52px}
+#mkp .bar{justify-content:center;gap:40px}
+}
+@media(prefers-reduced-motion:reduce){
+#mkp *{transition:none!important;animation:none!important}
+}
 </style>
 
 <div id="mkp">
   <div class="warn">Masuk dari TikTok atau Facebook? Tekan 3 titik di atas kanan, pilih <b>Open in browser</b> sebelum buat payment.</div>
 
-  <header class="hero dark">
-    <div class="hgrid">
-      <div class="w">
-        <p class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>MAMATKILAT</p>
-        <h1>Buat video AI sendiri, <span class="hl">dari zero.</span></h1>
-        <p class="sub">E-Book V2 dan 9 part video panduan step-by-step guna ChatGPT, Flow dan CapCut. Mula dari basic sampai advance.</p>
-        <a class="cta neon" href="#bcl-payment-form" id="mk-herocta">Dapatkan kit, RM29.90</a>
+  <header class="scene">
+    <div class="in">
+      <p class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>MAMATKILAT</p>
+      <div class="shot">
+        <div class="fan" aria-hidden="true"><img width="328" height="492" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-LZGUsTKD-6b2e7975ba93e.webp" alt="" loading="lazy"><img width="414" height="599" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-hxA5GCwr-6b2e79bc865c2.webp" alt="" loading="lazy"><img width="276" height="414" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-86eJ6fYh-6b2e797d8f486.webp" alt="" loading="lazy"><img width="320" height="452" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-MCkljLce-6b2e797f6b587.webp" alt="" loading="lazy"></div>
+        <img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-JNzzjP4c-6b2e797981f8a.webp" width="556" height="900" fetchpriority="high" alt="Drama AI student bertajuk Cinta Yang Dikhianati: lelaki berwajah risau dan wanita bertudung menangis">
+        <i></i><i></i>
+        <p class="cred">“Cinta Yang Dikhianati”, drama oleh student. <a href="#mk-drama">Tonton</a></p>
+      </div>
+      <div class="w say">
+        <h1>Drama ni student kami buat sendiri, <span class="hl">guna AI.</span></h1>
+        <p class="sub">Dia belajar basic dari kit ini. Anda pun boleh mula dari zero: <span style="white-space:nowrap">E-Book V2</span> dan 9 part video step-by-step.</p>
+        <a class="cta neon" href="#bcl-payment-form" id="mk-herocta">Saya nak belajar, RM29.90</a>
         <p class="terms">Boleh guna phone. Boleh mula dengan ChatGPT dan Flow versi free.</p>
       </div>
-      <div class="stage">
-        <div class="pop">
+    </div>
+  </header>
+
+  <section class="count" aria-label="Pembeli kit">
+    <div class="w"><ul>
+      <li><b class="roll">1,000+</b><span>pembeli sejak Mei 2026</span></li>
+      <li><b class="roll">705</b><span>ahli dalam Group Support</span></li>
+    </ul></div>
+  </section>
+
+  <section class="sec dark" id="mk-hasil">
+    <div class="w proof main">
+      <div class="a">
+        <p class="big">“saya dah start buat drama belajr dari sini basic”</p>
+        <p class="who">Mesej student dalam Group Support Mamatkilat</p>
+      </div>
+      <button class="zoom" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-qcc0lPHC-6b2e79779f5c0.webp" width="1000" height="1853" loading="lazy" alt="Screenshot penuh Group Support Mamatkilat, 705 members: saya dah start buat drama belajr dari sini basic, bersama video 54 saat Cinta Yang Dikhianati"></button>
+      <div class="b">
+        <figure class="tt" id="mk-drama">
+          <a class="play" href="https://vt.tiktok.com/ZSteNsDsu/" target="_blank" rel="noopener" data-tt="7722777394473471240"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-JNzzjP4c-6b2e797981f8a.webp" width="556" height="900" loading="lazy" alt=""><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>Tonton drama ni</span></a>
+          <figcaption>Video asal di TikTok student: <a href="https://vt.tiktok.com/ZSteNsDsu/" target="_blank" rel="noopener">@golotech24</a></figcaption>
+        </figure>
+        <p class="sub">Drama perlukan watak yang sama dari satu scene ke scene lain. Dalam kit, itu Part 8, Part 9 dan klip gabung scene dalam CapCut.</p>
+        <a class="cta neon" href="#bcl-payment-form">Saya pun nak buat drama</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec yel">
+    <div class="w proof wide flip">
+      <div>
+        <p class="big">“Saya mmg Zero pasal AI ni… saya berjaya hasilkan video akhirnya.”</p>
+        <p class="who">Student V2, dalam Telegram</p>
+        <a class="cta" href="#bcl-payment-form">Saya pun nak mula</a>
+      </div>
+      <button class="zoom" type="button" style="box-shadow:none;border-color:#0a0a0a"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-ikc8LgN0-6b231e447daf3.webp" loading="lazy" width="800" height="633" alt="Screenshot penuh feedback: Secara jujurnya, saya amat berpuashati, video dan penerangan sangat jelas, dari mula-mula nak create sampai dah jadi video. Step by step… saya mmg Zero pasal AI ni, alhamdulillah… saya berjaya hasilkan video akhirnya."></button>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="w">
+      <h2>Baru mula pun, hasil dah macam ni.</h2>
+      <p class="sub">Semua video student. Swipe, dan tekan untuk tengok screenshot asal.</p>
+    </div>
+    <div class="flow" tabindex="0" role="group" aria-label="Hasil video student">
+      <figure><button class="zoom" type="button" data-full="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-Gd3d0IHU-6b1c12f9b628e.webp"><img width="414" height="599" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-hxA5GCwr-6b2e79bc865c2.webp" loading="lazy" alt="Video botol minyak wangi dengan kelopak bunga, hasil student"></button><figcaption>“My 1st project”<small>Dari tak pernah buat video AI, student V1</small></figcaption></figure>
+      <figure><button class="zoom" type="button" data-full="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-r9lyIEV3-6b1c12fdadb67.webp"><img width="328" height="492" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-LZGUsTKD-6b2e7975ba93e.webp" loading="lazy" alt="Video promosi ATV Ride RM10 hasil student"></button><figcaption>“Alhamdulillah berjaya... First time buat”<small>Group Support, student V1</small></figcaption></figure>
+      <figure><button class="zoom" type="button" data-full="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-0vYZQZ30-6b1c12fc5bcb6.webp"><img width="320" height="452" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-MCkljLce-6b2e797f6b587.webp" loading="lazy" alt="Video lelaki di sebelah kereta di bilik pameran, hasil student"></button><figcaption>“1st video edit (guna product sndiri) saje je test”<small>First time buat, student V1</small></figcaption></figure>
+      <figure><button class="zoom" type="button" data-full="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-AQaMh7kv-6b1c12ff2f22d.webp"><img width="276" height="414" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-86eJ6fYh-6b2e797d8f486.webp" loading="lazy" alt="Video kasut putih, hasil student"></button><figcaption>“Saya try guna link Omni prompt generator yang admin bagi tu, ok tak”<small>Pakai bonus Omni Prompt Generator, student V1</small></figcaption></figure>
+      <figure><button class="zoom" type="button"><img width="640" height="360" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-tH7Cnf5r-6b1c133e769bb.webp" loading="lazy" style="object-position:62% 50%" alt="Video pelajar berjalan di koridor sekolah, hasil student"></button><figcaption>“percubaan ke 2.. tk smooth sgt.. ada part yg kena baiki”<small>Percubaan ke-2, student V2</small></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec" id="mk-fb">
+    <div class="w">
+      <h2>Kata mereka yang dah beli.</h2>
+      <p class="sub">Ayat asal student. Tekan gambar untuk besarkan.</p>
+      <div class="voices">
+        <figure class="voice"><h3>Baru sejam beli, dah jadi.</h3><blockquote>“Alhamdulillah..dh JD.. Terima kasih tuan. <mark>Ikut satu2 step yg tuan bg</mark>”</blockquote><button class="zoom" type="button"><img width="536" height="800" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-SXmwvKcU-6b1c12fb056d2.webp" loading="lazy" alt="Screenshot WhatsApp student V2"></button><p>WhatsApp, student V2</p></figure>
+        <figure class="voice"><h3>Dah berumur pun boleh ikut.</h3><blockquote>“Okay.. mudah ikut sbb ajar step by step.. boleh ulang2 belajar sampai jadi.. &amp; satu lg .. soalan dijawab tk kira masa. <mark>Klau org yg dh berumur mcm sy boleh ikut</mark>… apalagi anak2 muda”</blockquote><button class="zoom" type="button"><img width="520" height="1130" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-cCOqt0YB-6b1c133b17702.webp" loading="lazy" alt="Screenshot WhatsApp student V2"></button><p>WhatsApp, student V2</p></figure>
+        <figure class="voice"><h3>7 content dalam sehari.</h3><blockquote>“amat berbantu dari saya tak tau pape, sampaikan saya da bole <mark>buat 7 content dalam masa sehari</mark> untuk assignment”</blockquote><button class="zoom land" type="button"><img width="799" height="245" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-tM47Xu0q-6b1c12f1bf18f.webp" loading="lazy" alt="Screenshot testimoni student V1"></button><p>Student V1</p></figure>
+        <figure class="voice"><h3>Baru belajar, dah puas hati.</h3><blockquote>“Alhamdulillah terima kasih mudah di fahami dan sangat membantu untuk saya hasilkan video.. <mark>Walaupun saya baru belajar tapi alhamdulillah hasil yg memuaskan</mark> Terima kasih banyak ya”</blockquote><button class="zoom land" type="button"><img width="900" height="558" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-hhMPwONO-6b2a258337a7f.webp" loading="lazy" alt="Screenshot Telegram student"></button><p>Student, dalam Telegram</p></figure>
+      </div>
+      <ul class="also">
+        <li><button class="zm" type="button"><img width="797" height="149" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-PTN3d7qB-6b1c12f3e692f.webp" loading="lazy" alt="Screenshot komen TikTok"><span>“Korang beli lah, saya dah beli dengan abang nie. Senang nak faham”</span><small>Komen TikTok</small></button></li>
+        <li><button class="zm" type="button"><img width="520" height="305" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-5f4L44qQ-6b1c1338d7c0e.webp" loading="lazy" alt="Screenshot chat student V2 bersama video Bab Kedua, Perjalanan Kerjaya"><span>“Salam.. t kasih ajarkan cara hasilkan bahan ai”</span><small>Student V2</small></button></li>
+        <li><button class="zm" type="button"><img width="747" height="251" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-8AUvI6fJ-6b1c12f5607f9.webp" loading="lazy" alt="Screenshot testimoni student V1"><span>“Suka rse,jd jugak buat vdeo nmpk real..hihihi.”</span><small>Student V1</small></button></li>
+        <li><button class="zm" type="button"><img width="738" height="77" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-3MbzepFI-6b1c12f795fe3.webp" loading="lazy" alt="Screenshot komen live TikTok"><span>“lagi murah dari other seller”</span><small>Live TikTok</small></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="w">
+      <h2>Dah cuba sendiri, tapi tersangkut?</h2>
+      <p class="sub">Setiap masalah biasa beginner ada tempatnya dalam kit.</p>
+      <ul class="fix">
+        <li><img width="369" height="799" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-NNboSCuL-6b1c127040972.webp" loading="lazy" style="object-position:50% 48%" alt=""><b>Tak tahu nak tulis prompt apa</b><span><em>Group Arahan Prompt</em> dan <em>Master Prompt</em>: salin, tampal, guna.</span></li>
+        <li><img width="640" height="357" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-7c67kR6m-6b1c1267ebe33.webp" loading="lazy" alt=""><b>Watak bertukar bila tukar scene</b><span><em>Part 8 dan 9</em>: kekalkan watak, tempat sama atau berbeza.</span></li>
+        <li><img width="640" height="357" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-4CRjD81d-6b1b368881ba1.webp" loading="lazy" alt=""><b>Nak masukkan muka atau produk sendiri</b><span><em>Part 5, 6 dan 7</em>: muka, produk, dan kedua-duanya sekali.</span></li>
+        <li><img width="600" height="1060" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-fivQ3ij0-6b1c126b85da7.webp" loading="lazy" style="object-position:50% 30%" alt=""><b>Klip dah ada, tak tahu nak gabung</b><span><em>Klip editing</em>: gabung scene dalam CapCut sampai siap post.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="adam" id="mk-adam">
+    <div class="poster">
+      <svg class="bolt" viewBox="0 0 300 520" preserveAspectRatio="none" aria-hidden="true"><path d="M196 0 20 292h116L92 520 284 206H160z"/></svg>
+      <p class="kplus"><b>1K+</b><span>student</span></p>
+      <div class="ramai" aria-hidden="true"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-qb8NV7sM-6b2e7982076ce.webp" width="1360" height="920" loading="lazy" alt=""><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-ahLc5Phv-6b2e7984330dc.webp" width="1360" height="920" loading="lazy" alt=""><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-ZxExFaM5-6b2e798087161.webp" width="1360" height="920" loading="lazy" alt=""></div>
+      <div class="me"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-A8di1dz0-6b2e7973d5e96.webp" width="900" height="1257" loading="lazy" alt="Tuan Adam dari Mamatkilat, berhoodie hitam kuning, berpeluk tubuh"><p class="plate"><b>Tuan Adam</b><span>Pengajar Video AI</span></p></div>
+    </div>
+    <div class="intro">
+      <div class="w">
+        <h2>Saya Tuan Adam.<br>Saya yang ajar anda.</h2>
+        <p class="sub">Saya tunjuk satu per satu dalam video panduan, dari basic sampai advance. Kalau tersangkut, tanya dalam Group Support. Saya bantu.</p>
+        <a class="cta neon" href="#bcl-payment-form">Belajar dengan Tuan Adam, RM29.90</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="mk-support">
+    <div class="w">
+      <h2>Mula-mula dia tersangkut. Sekarang dia pula ajar orang lain.</h2>
+      <p class="sub">Ini yang berlaku dalam Group Support, percuma bersama kit.</p>
+      <ol class="help">
+        <li><h3>Dia tanya, Tuan Adam tunjuk silapnya.</h3><p>“saya dah buat ikut step… sekali keluar org Len.” Tuan Adam balas dua minit kemudian, dan tunjuk apa yang tertinggal: gambar pada start frame.</p><button class="zoom" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-60frsTw4-6b2e79baaa71c.webp" width="880" height="1912" loading="lazy" alt="Screenshot penuh Group Support Mamatkilat, 705 members: student tanya kenapa video keluar orang lain, Tuan Adam terangkan gambar kena dimasukkan pada start frame"></button></li>
+        <li><h3>Video dia jadi.</h3><p>“terima kasih atas tunjuk ajar.” Bila ahli lain tanya cara buat loghat dalam video tu, dia sendiri yang jawab.</p><button class="zoom" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-YlbQcASc-6b2e79b8e754b.webp" width="880" height="1912" loading="lazy" alt="Screenshot penuh Group Support Mamatkilat, 705 members: Tuan Adam ucap tahniah pada video student, student balas terima kasih atas tunjuk ajar dan ajar ahli lain"></button></li>
+      </ol>
+      <a class="cta" href="#bcl-payment-form">Saya nak belajar dengan support</a>
+    </div>
+  </section>
+
+  <section class="sec dark kit">
+    <div class="w">
+      <h2>Buka laptop atau phone, terus belajar.</h2>
+      <p class="sub">ChatGPT untuk prompt, Flow untuk jana video, CapCut untuk gabung. Dari idea sampai siap untuk dipost.</p>
+      <div class="kg">
+        <div class="stage">
+          <div class="pop">
           <span class="lp" style="left:11.55%;top:31.30%;width:76.95%"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-C1o4aHqt-6b2a25790b6a9.webp" width="770" height="574" alt="Laptop dengan video panduan keluar dari skrin, dan playlist yang sama dibuka di phone"></span>
           <span class="cd" style="left:7.45%;top:4.15%;width:38.14%;--x:62%;--y:85%;--d:0.66s;--f:4.65s"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-K4Ay9LYe-6b2a257c0456d.webp" width="381" height="312" alt=""></span>
           <span class="cd" style="left:52.23%;top:0.00%;width:38.41%;--x:-56%;--y:87%;--d:0.78s;--f:5.10s"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-2MGbCxyM-6b2a257e51b85.webp" width="384" height="335" alt=""></span>
@@ -237,128 +465,38 @@
           <span class="ph" style="left:72.14%;top:53.15%;width:25.73%;--x:-136%;--y:-56%;--d:1.0s;--f:6.90s"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-PHOKN1Hl-6b2a25814c049.webp" width="257" height="400" alt=""></span>
         </div>
         <script>document.querySelector('#mkp .pop').classList.add('wait');</script>
-        <ul class="inbox"><li><b>V2</b>E-Book</li><li><b>9 part</b>Video panduan</li><li><b>4 bonus</b>Percuma</li></ul>
+          <ul class="inbox"><li><b>V2</b>E-Book</li><li><b>9 part</b>Video panduan</li><li><b>4 bonus</b>Percuma</li></ul>
+        </div>
+        <div class="list">
+          <div><h3>Basic</h3><ol>
+            <li><span>Part 1</span>Pengenalan Flow &amp; ChatGPT</li><li><span>Part 2</span>Teknik 1: Text to Video</li><li><span>Part 3</span>Teknik 2: Frame to Video</li><li><span>Part 4</span>Teknik 3: Ingredients</li></ol></div>
+          <div><h3>Advance</h3><ol>
+            <li><span>Part 5</span>Guna muka sendiri</li><li><span>Part 6</span>Guna produk</li><li><span>Part 7</span>Muka + produk</li><li><span>Part 8</span>Kekalkan watak, tempat sama</li><li><span>Part 9</span>Kekalkan watak, tempat berbeza</li><li><span>Klip</span>Editing: gabung scene dalam CapCut</li></ol></div>
+        </div>
       </div>
-    </div>
-  </header>
-
-  <section class="sec" id="mk-hasil">
-    <div class="w">
-      <h2>Semua video ni pembeli yang buat.</h2>
-      <p class="sub">Ada yang baru pertama kali cuba. Tekan gambar untuk besarkan.</p>
-    </div>
-    <div class="rail clips" tabindex="0" role="group" aria-label="Hasil video pembeli">
-      <figure class="clip"><button class="zoom" type="button"><img style="width:159%;left:-26.9%;top:-51.6%" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-r9lyIEV3-6b1c12fdadb67.webp" loading="lazy" alt="Hasil pembeli: video promosi ATV, dikongsi dalam group support"></button><figcaption><p>“Alhamdulillah berjaya... First time buat”<small>Group Support, pembeli V1</small></p></figcaption></figure>
-      <figure class="clip"><button class="zoom" type="button"><img style="width:162.5%;left:-34.4%;top:-55.6%" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-0vYZQZ30-6b1c12fc5bcb6.webp" loading="lazy" alt="Hasil pembeli: video lelaki di sebelah kereta di bilik pameran"></button><figcaption><p>“1st video edit (guna product sndiri) saje je test”<small>First time buat, pembeli V1</small></p></figcaption></figure>
-      <figure class="clip"><button class="zoom" type="button"><img style="width:110.5%;left:-5.8%;top:-6.4%" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-Gd3d0IHU-6b1c12f9b628e.webp" loading="lazy" alt="Hasil pembeli: video botol minyak wangi dengan kelopak bunga"></button><figcaption><p>“My 1st project”<small>Dari tak pernah buat video AI, pembeli V1</small></p></figcaption></figure>
-      <figure class="clip"><button class="zoom" type="button"><img style="width:188.5%;left:-29.7%;top:-79%" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-AQaMh7kv-6b1c12ff2f22d.webp" loading="lazy" alt="Hasil pembeli: video kasut putih, guna Omni Prompt Generator"></button><figcaption><p>“Saya try guna link Omni prompt generator yang admin bagi tu, ok tak”<small>Hasil pakai Omni Prompt Generator, pembeli V1</small></p></figcaption></figure>
-    </div>
-    <div class="w wides">
-      <figure class="wide"><button class="zoom" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-tH7Cnf5r-6b1c133e769bb.webp" loading="lazy" width="640" height="360" alt="Hasil video pembeli V2, percubaan kedua: pelajar berjalan di koridor sekolah"></button><figcaption><p>“Assalamualaikum.. percubaan ke 2.. tk smooth sgt.. ada part yg kena baiki”<small>Percubaan ke-2, pembeli V2</small></p></figcaption></figure>
-      <figure class="wide"><button class="zoom" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-dBMA9p0l-6b1c133c73f55.webp" loading="lazy" width="640" height="358" alt="Hasil video pembeli V2 bertajuk Bab Kedua, Perjalanan Kerjaya 1986–2026"></button><figcaption><p>Bab Kedua, Perjalanan Kerjaya 1986–2026<small>Hasil video pembeli V2</small></p></figcaption></figure>
-    </div>
-  </section>
-
-  <section class="sec yel">
-    <div class="w story">
-      <div>
-        <p class="big">“Saya mmg Zero pasal AI ni… saya berjaya hasilkan video akhirnya.”</p>
-        <p class="who">Pembeli V2, dalam Telegram</p>
-        <a class="cta" href="#bcl-payment-form">Saya pun nak mula</a>
-      </div>
-      <button class="zoom" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-ikc8LgN0-6b231e447daf3.webp" loading="lazy" width="800" height="633" alt="Screenshot penuh feedback: Secara jujurnya, saya amat berpuashati, video dan penerangan sangat jelas, dari mula-mula nak create sampai dah jadi video. Step by step… saya mmg Zero pasal AI ni, alhamdulillah… saya berjaya hasilkan video akhirnya."></button>
+      <div class="ebook"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-eXot1ZUu-6b1b3679ea087.webp" loading="lazy" width="700" height="766" alt="E-Book Buat Video AI Sendiri Dari Zero, versi V2"><div><h3>E-Book V2</h3><p>“Buat Video AI Sendiri Dari Zero”, khas untuk beginner. Baca bila perlu, ikut step bila buat.</p></div></div>
+      <a class="cta neon" href="#bcl-payment-form">Dapatkan kit, RM29.90</a>
     </div>
   </section>
 
   <section class="sec">
     <div class="w">
-      <h2>Dari idea ke video siap.</h2>
-      <p class="sub">Panduan ikut susunan kerja sebenar, satu langkah pada satu masa.</p>
-      <ol class="steps">
-        <li><span class="num" aria-hidden="true">1</span><h3>Idea</h3><p>Tentukan apa video yang anda nak buat.</p></li>
-        <li><span class="num" aria-hidden="true">2</span><h3>Prompt</h3><span class="tool">ChatGPT</span><p>Tulis arahan prompt yang betul.</p></li>
-        <li><span class="num" aria-hidden="true">3</span><h3>Jana video</h3><span class="tool">Flow</span><p>Hasilkan visual dan video AI.</p></li>
-        <li><span class="num" aria-hidden="true">4</span><h3>Edit &amp; post</h3><span class="tool">CapCut</span><p>Gabung scene dan siap untuk dipost.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="sec dark">
-    <div class="w">
-      <h2>9 part video, tambah satu klip editing.</h2>
-      <p class="sub">Habiskan basic dulu. Lepas tu baru masuk muka sendiri, produk dan watak.</p>
-      <div class="tracks">
-        <div class="track" style="--c:var(--neon)"><h3>Basic</h3><ol>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-0FcgqfUI-6b1b367c5d972.webp" loading="lazy" alt=""><div><span>Part 1</span><b>Pengenalan Flow &amp; ChatGPT</b></div></li>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-VcXlhJnX-6b1b367ea7b93.webp" loading="lazy" alt=""><div><span>Part 2</span><b>Teknik 1: Text to Video</b></div></li>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-JnIhunMJ-6b1b3680c820f.webp" loading="lazy" alt=""><div><span>Part 3</span><b>Teknik 2: Frame to Video</b></div></li>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-uF07HCnJ-6b1b3682d71a3.webp" loading="lazy" alt=""><div><span>Part 4</span><b>Teknik 3: Ingredients</b></div></li>
-        </ol></div>
-        <div class="track adv" style="--c:#fff"><h3>Advance</h3><ol>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-gIk8XjDc-6b1b36852f56b.webp" loading="lazy" alt=""><div><span>Part 5</span><b>Guna muka sendiri</b></div></li>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-QejU5XCA-6b1b368665b13.webp" loading="lazy" alt=""><div><span>Part 6</span><b>Guna produk</b></div></li>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-4CRjD81d-6b1b368881ba1.webp" loading="lazy" alt=""><div><span>Part 7</span><b>Muka + produk</b></div></li>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-7c67kR6m-6b1c1267ebe33.webp" loading="lazy" alt=""><div><span>Part 8</span><b>Kekalkan watak, tempat sama</b></div></li>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-Po4agVkp-6b1c126a156a0.webp" loading="lazy" alt=""><div><span>Part 9</span><b>Kekalkan watak, tempat berbeza</b></div></li>
-        </ol></div>
-        <div class="track" style="--c:transparent"><h3>Editing</h3><ol>
-          <li><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-fivQ3ij0-6b1c126b85da7.webp" loading="lazy" alt=""><div><span>Klip editing</span><b>Gabung scene dalam CapCut</b></div></li>
-        </ol></div>
-      </div>
-      <a class="cta neon mid" href="#bcl-payment-form">Dapatkan kit, RM29.90</a>
-    </div>
-  </section>
-
-  <section class="sec lav">
-    <div class="w">
-      <h2>Baca satu, tengok satu.</h2>
-      <p class="sub">Dua bahan utama dalam pakej anda.</p>
-      <div class="got">
-        <div><figure><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-eXot1ZUu-6b1b3679ea087.webp" loading="lazy" width="700" height="766" alt="E-Book Buat Video AI Sendiri Dari Zero, versi V2"></figure>
-          <h3>E-Book V2</h3><p>“Buat Video AI Sendiri Dari Zero”, khas untuk beginner. Panduan dari idea, prompt dan visual sehingga video siap untuk dipost, guna ChatGPT, Flow dan CapCut.</p></div>
-        <div><figure class="phone"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-RFUEHizj-6b1b367b2c0a8.webp" loading="lazy" width="560" height="1211" alt="Playlist video panduan buat video AI"></figure>
-          <h3>Video panduan</h3><p>Playlist latest tutorial: pengenalan, 3 teknik basic, 5 teknik advance dan cara gabung scene dalam CapCut.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec chats" id="mk-fb">
-    <div class="w">
-      <h2>Apa kata pembeli.</h2>
-      <p class="sub">Screenshot sebenar dari Telegram, WhatsApp dan TikTok.</p>
-    </div>
-    <div class="rail" tabindex="0" role="group" aria-label="Feedback pembeli">
-      <figure class="chat"><button class="zoom" type="button" style="--p:50% 100%"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-hhMPwONO-6b2a258337a7f.webp" width="900" height="558" loading="lazy" alt="Screenshot feedback pembeli dalam Telegram"></button><blockquote>“Alhamdulillah terima kasih mudah di fahami dan sangat membantu untuk saya hasilkan video.. Walaupun saya baru belajar tapi alhamdulillah hasil yg memuaskan Terima kasih banyak ya”</blockquote><p>Pembeli, dalam Telegram</p></figure>
-      <figure class="chat"><button class="zoom" type="button" style="--p:50% 96%"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-cCOqt0YB-6b1c133b17702.webp" loading="lazy" alt="Screenshot chat pembeli V2"></button><blockquote>“Okay.. mudah ikut sbb ajar step by step.. boleh ulang2 belajar sampai jadi.. &amp; satu lg .. soalan dijawab tk kira masa. Klau org yg dh berumur mcm sy boleh ikut… apalagi anak2 muda”</blockquote><p>Pembeli V2</p></figure>
-      <figure class="chat"><button class="zoom" type="button" style="--p:50% 38%"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-SXmwvKcU-6b1c12fb056d2.webp" loading="lazy" alt="Screenshot WhatsApp pembeli V2"></button><blockquote>“Alhamdulillah..dh JD.. Terima kasih tuan. Ikut satu2 step yg tuan bg”</blockquote><p>Beli baru satu jam, dah boleh buat video AI. Pembeli V2</p></figure>
-      <figure class="chat"><button class="zoom fit" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-tM47Xu0q-6b1c12f1bf18f.webp" loading="lazy" alt="Screenshot testimoni pembeli V1"></button><blockquote>“amat berbantu dari saya tak tau pape, sampaikan saya da bole buat 7 content dalam masa sehari untuk assignment”</blockquote><p>Pembeli V1</p></figure>
-      <figure class="chat"><button class="zoom" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-5f4L44qQ-6b1c1338d7c0e.webp" loading="lazy" alt="Screenshot chat pembeli V2 bersama video"></button><blockquote>“Salam.. t kasih ajarkan cara hasilkan bahan ai”</blockquote><p>Bersama video hasil sendiri. Pembeli V2</p></figure>
-      <figure class="chat"><button class="zoom fit" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-PTN3d7qB-6b1c12f3e692f.webp" loading="lazy" alt="Screenshot komen TikTok"></button><blockquote>“Korang beli lah, saya dah beli dengan abang nie. Senang nak faham”</blockquote><p>Komen TikTok, pembeli V1</p></figure>
-      <figure class="chat"><button class="zoom fit" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-8AUvI6fJ-6b1c12f5607f9.webp" loading="lazy" alt="Screenshot testimoni pembeli V1"></button><blockquote>“Suka rse,jd jugak buat vdeo nmpk real..hihihi.”</blockquote><p>Pembeli V1</p></figure>
-      <figure class="chat"><button class="zoom fit" type="button"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-3MbzepFI-6b1c12f795fe3.webp" loading="lazy" alt="Screenshot komen live TikTok"></button><blockquote>“lagi murah dari other seller”</blockquote><p>Komen live TikTok</p></figure>
-    </div>
-    <p class="w hint">Swipe untuk baca lagi. Tekan gambar untuk besarkan.</p>
-  </section>
-
-  <section class="sec cob">
-    <div class="w">
       <h2>4 bonus percuma bersama kit.</h2>
       <p class="sub">Supaya anda tak tersangkut sorang-sorang, dan tak perlu fikir prompt dari kosong.</p>
       <div class="gifts">
-        <div class="gift"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-fOXqcOeY-6b1c126e9a738.webp" loading="lazy" alt="Group Support Mamatkilat dalam Telegram"><div><span class="free">Percuma</span><h3>Group Support</h3><p>Tanya soalan, kongsi hasil video dan dapat update terbaru video panduan.</p></div></div>
-        <div class="gift"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-NNboSCuL-6b1c127040972.webp" loading="lazy" style="object-position:50% 45%" alt="Group Arahan Prompt dalam Telegram"><div><span class="free">Percuma</span><h3>Group Arahan Prompt</h3><p>Group khas untuk dapat arahan prompt video AI yang boleh terus guna.</p></div></div>
-        <div class="gift"><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-A5bVFqlE-6b1c127365617.webp" loading="lazy" alt="Master Prompt Mamatkilat dengan butang Salin Prompt"><div><span class="free">Percuma</span><h3>Master Prompt Affiliate</h3><p>Prompt lengkap untuk video promosi AI (Veo Engine), contohnya video muka + produk. Tekan “Salin Prompt” dan tampal.</p></div></div>
+        <div class="gift"><img width="369" height="799" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-fOXqcOeY-6b1c126e9a738.webp" loading="lazy" alt="Group Support Mamatkilat dalam Telegram"><div><span class="free">Percuma</span><h3>Group Support</h3><p>Tanya soalan, kongsi hasil video dan dapat update terbaru video panduan.</p><img class="g705" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-mtW654CQ-6b2e797b6fefa.webp" width="800" height="112" loading="lazy" alt="Group Support Mamatkilat, 705 members, 38 online"></div></div>
+        <div class="gift"><img width="369" height="799" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-NNboSCuL-6b1c127040972.webp" loading="lazy" style="object-position:50% 45%" alt="Group Arahan Prompt dalam Telegram"><div><span class="free">Percuma</span><h3>Group Arahan Prompt</h3><p>Group khas untuk dapat arahan prompt video AI yang boleh terus guna.</p></div></div>
+        <div class="gift"><img width="520" height="797" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-A5bVFqlE-6b1c127365617.webp" loading="lazy" alt="Master Prompt Mamatkilat dengan butang Salin Prompt"><div><span class="free">Percuma</span><h3>Master Prompt Affiliate</h3><p>Prompt lengkap untuk video promosi AI (Veo Engine), contohnya video muka + produk. Tekan “Salin Prompt” dan tampal.</p></div></div>
         <div class="gift tall">
-          <div class="duo"><figure><img src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-BGABHgTM-6b1c1275cbd08.webp" loading="lazy" alt="Skrin Omni Prompt Generator: pilih durasi dan konsep video"><figcaption>Omni Prompt Generator</figcaption></figure><figure><img class="land" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-7hi0DRXj-6b1c12786986a.webp" loading="lazy" alt="Hasil: lelaki berbasikal di tepi sawah"><figcaption>Hasilnya</figcaption></figure></div>
+          <div class="duo"><figure><img width="428" height="798" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-BGABHgTM-6b1c1275cbd08.webp" loading="lazy" alt="Skrin Omni Prompt Generator: pilih durasi dan konsep video"><figcaption>Omni Prompt Generator</figcaption></figure><figure><img width="500" height="889" class="land" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-7hi0DRXj-6b1c12786986a.webp" loading="lazy" alt="Hasil: lelaki berbasikal di tepi sawah"><figcaption>Hasilnya</figcaption></figure></div>
           <div><span class="free">Percuma</span><h3>Omni Prompt Generator</h3><p>Pilih durasi video (4s, 6s, 8s atau 10s) dan konsep video, dan prompt dijana untuk anda.</p></div>
         </div>
       </div>
-    </div>
   </section>
 
   <section class="sec offer" id="mk-bayar">
     <div class="w">
-      <h2>Semua ini dalam satu pakej.</h2>
+      <h2>Bayar sekali. Ulang tengok bila-bila.</h2>
       <div class="deal">
         <img class="boxart" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-P3FbPz85-6b1b366da6347.webp" width="800" height="800" loading="lazy" alt="Kotak Kit Video AI Beginner V2 oleh Mamatkilat">
         <ul>
@@ -378,11 +516,10 @@
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 6 6L20 6"/></svg>Dapat update percuma</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 6 6L20 6"/></svg>Berpeluang jana side income</li>
           </ul>
-          <a class="cta neon" href="#bcl-payment-form">Ya, saya nak beli</a>
-          <p class="fine">Link kit dihantar ke email anda selepas payment berjaya. Caj gateway FPX RM1.00 ditambah di borang bayaran.</p>
+          <a class="cta neon" href="#bcl-payment-form">Saya nak mula sekarang</a>
+          <p class="fine"><b>Lebih 1,000 orang dah beli kit ini.</b> Link kit dihantar ke email anda selepas payment berjaya. Caj gateway FPX RM1.00 ditambah di borang bayaran.</p>
         </div>
       </div>
-    </div>
   </section>
 
   <section class="sec">
@@ -398,6 +535,7 @@
         <p><b>Tiada refund selepas membuat pembayaran.</b></p>
       </div>
     </div>
+  
   </section>
 
   <section class="sec faq">
@@ -417,9 +555,10 @@
   </section>
 
   <section class="end dark">
+    <div class="bg"><img width="556" height="900" src="https://platform-bcl.bsb-cdn.com/media/2026/12/inline-image-JNzzjP4c-6b2e797981f8a.webp" loading="lazy" alt=""></div>
     <div class="w">
-      <h2>Berminat nak belajar?</h2>
-      <a class="cta neon" href="#bcl-payment-form">Beli Kit Video AI, RM29.90</a>
+      <h2>Video pertama anda, bila nak mula?</h2>
+      <a class="cta neon" href="#bcl-payment-form">Mula sekarang, RM29.90</a>
       <p>Isi borang bayaran di bawah. Masuk dari TikTok atau Facebook? Tekan 3 titik di atas kanan dan pilih Open in browser dulu.</p>
     </div>
   </section>
@@ -446,11 +585,52 @@
   // tekan gambar untuk besarkan
   var lb=document.getElementById('mk-lb'),im=lb.querySelector('img'),x=lb.querySelector('button'),last=null;
   function shut(){if(!lb.classList.contains('open'))return;lb.classList.remove('open');if(last)last.focus({preventScroll:true});}
-  [].forEach.call(root.querySelectorAll('.zoom'),function(b){
-    b.addEventListener('click',function(){var i=b.querySelector('img');last=b;im.src=i.currentSrc||i.src;im.alt=i.alt;lb.classList.add('open');x.focus({preventScroll:true});});
+  [].forEach.call(root.querySelectorAll('.zoom,.zm'),function(b){
+    b.addEventListener('click',function(){var i=b.querySelector('img');last=b;im.src=b.getAttribute('data-full')||i.currentSrc||i.src;im.alt=i.alt;lb.classList.add('open');x.focus({preventScroll:true});});
   });
   lb.addEventListener('click',shut);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();if(e.key==='Tab'&&lb.classList.contains('open')){e.preventDefault();x.focus();}});
+
+  // angka berpusing bila masuk pandangan: kedua-dua nombor mula dan berhenti serentak
+  var cnt=root.querySelector('.count');
+  if(!reduce&&'IntersectionObserver' in window){
+    var rolls=[].slice.call(cnt.querySelectorAll('.roll')),k=0;
+    rolls.forEach(function(b){
+      var t=b.textContent,out='<span class="sr">'+t+'</span><span aria-hidden="true">';
+      t.split('').forEach(function(ch){
+        if(!/\d/.test(ch)){out+=ch;return;}
+        var n=100+10*(k++%3)+(+ch),s='';for(var i=0;i<=n;i++)s+='<i>'+(ch==='1'?1:i%10)+'</i>';
+        out+='<span class="dg" style="--to:-'+n+'em"><u>'+ch+'</u><s>'+s+'</s></span>';});
+      b.innerHTML=out+'</span>';});
+    new IntersectionObserver(function(es,o){if(es[es.length-1].isIntersecting){rolls.forEach(function(b){b.classList.add('go');});o.disconnect();}},{threshold:.6,rootMargin:'0px 0px -8% 0px'}).observe(cnt);
+  }
+
+  // poster Adam: kilat menyambar, kemudian Adam naik
+  var ad=root.querySelector('.adam');
+  if(!reduce&&'IntersectionObserver' in window){ad.classList.add('pre');
+    new IntersectionObserver(function(es,o){if(es[es.length-1].isIntersecting){ad.classList.remove('pre');ad.classList.add('hit');o.disconnect();}},{threshold:.35}).observe(ad.querySelector('.poster'));}
+
+  // tonton drama: player rasmi TikTok dalam page; kalau gagal, link biasa ke TikTok
+  var tt=root.querySelector('.play[data-tt]');
+  if(tt)tt.addEventListener('click',function(e){e.preventDefault();var f=document.createElement('iframe');
+    f.src='https://www.tiktok.com/player/v1/'+tt.getAttribute('data-tt')+'?autoplay=1&rel=0&description=0&music_info=0';
+    f.title='Drama Cinta Yang Dikhianati di TikTok';f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;tt.parentNode.replaceChild(f,tt);f.focus();});
+
+  // hasil pembeli: kad condong 3D ikut kedudukan, gerak sendiri sampai disentuh
+  var fl=root.querySelector('.flow'),fs=[].slice.call(fl.children),tick=0;
+  function tilt(){tick=0;var c=fl.scrollLeft+fl.clientWidth/2;fs.forEach(function(f){
+    var d=(f.offsetLeft-fl.offsetLeft+f.offsetWidth/2-c)/f.offsetWidth,m=Math.max(-1.6,Math.min(1.6,d));
+    f.classList.toggle('on',Math.abs(d)<.5);
+    if(!reduce)f.firstElementChild.style.transform='translateX('+(-m*26)+'px) rotateY('+(-m*38)+'deg) scale('+(1-Math.abs(m)*.14)+')';});}
+  fl.addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(tilt);},{passive:true});
+  window.addEventListener('resize',tilt);
+  fl.style.scrollBehavior='auto';fl.scrollLeft=fs[1].offsetLeft-fl.offsetLeft+fs[1].offsetWidth/2-fl.clientWidth/2;tilt();
+  if(!reduce&&'IntersectionObserver' in window){
+    var tm=0,held=false,n=1,stop=function(){held=true;clearInterval(tm);};
+    ['pointerdown','wheel','keydown','focusin','touchstart'].forEach(function(e){fl.addEventListener(e,stop,{passive:true});});
+    new IntersectionObserver(function(es){clearInterval(tm);if(es[es.length-1].isIntersecting&&!held)tm=setInterval(function(){
+      n=(n+1)%fs.length;var f=fs[n];fl.scrollTo({left:f.offsetLeft-fl.offsetLeft+f.offsetWidth/2-fl.clientWidth/2,behavior:'smooth'});},2600);},{threshold:.5}).observe(fl);
+  }
 
   // bar beli: muncul lepas butang hero, hilang bila tawaran atau borang kelihatan
   var bar=document.getElementById('mk-sbar'),past=false,seen={};
