@@ -163,7 +163,16 @@
 #mkp .count ul{display:grid;grid-template-columns:1.35fr 1fr;gap:4px 18px;align-items:end}
 #mkp .count b{display:block;font:800 clamp(52px,16.5vw,104px)/.9 var(--disp);letter-spacing:-.04em}
 #mkp .count li+li b{font-size:clamp(38px,11vw,72px)}
-#mkp .count span{display:block;margin-top:8px;font-weight:600;font-size:16px;line-height:1.25}
+#mkp .count li>span{display:block;margin-top:8px;font-weight:600;font-size:16px;line-height:1.25}
+
+/* angka berpusing: setiap digit satu gegelung, berhenti dari kiri ke kanan */
+#mkp .roll .dg{position:relative;display:inline-block;margin:0;height:1em;line-height:1;font:inherit;vertical-align:baseline;clip-path:inset(.02em -.12em .02em -.12em)}
+#mkp .roll .dg{line-height:1em}
+#mkp .roll .dg>u{visibility:hidden;text-decoration:none}
+#mkp .roll .dg>s{position:absolute;left:0;right:0;top:0;text-decoration:none;text-align:center;transition:transform var(--t) cubic-bezier(.12,.75,.12,1) var(--w)}
+#mkp .roll .dg s i{display:block;height:1em;font-style:normal}
+#mkp .roll.go .dg>s{transform:translateY(var(--to))}
+#mkp .roll .sr{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* bukti utama */
 #mkp .proof{display:grid;gap:30px}
@@ -300,8 +309,8 @@
 
   <section class="count" aria-label="Pembeli kit">
     <div class="w"><ul>
-      <li><b>1,000+</b><span>pembeli sejak Mei 2026</span></li>
-      <li><b>705</b><span>ahli dalam Group Support</span></li>
+      <li><b class="roll">1,000+</b><span>pembeli sejak Mei 2026</span></li>
+      <li><b class="roll">705</b><span>ahli dalam Group Support</span></li>
     </ul></div>
   </section>
 
@@ -521,6 +530,17 @@
   });
   lb.addEventListener('click',shut);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();if(e.key==='Tab'&&lb.classList.contains('open')){e.preventDefault();x.focus();}});
+
+  // angka berpusing bila masuk pandangan
+  if(!reduce&&'IntersectionObserver' in window)[].forEach.call(root.querySelectorAll('.roll'),function(b){
+    var t=b.textContent,k=0,out='<span class="sr">'+t+'</span><span aria-hidden="true">';
+    t.split('').forEach(function(ch){
+      if(!/\d/.test(ch)){out+=ch;return;}
+      var n=10*(k+1)+(+ch),s='';for(var i=0;i<=n;i++)s+='<i>'+(ch==='1'?1:i%10)+'</i>';
+      out+='<span class="dg" style="--to:-'+n+'em;--t:'+(1.5+k*.35)+'s;--w:'+k*.08+'s"><u>'+ch+'</u><s>'+s+'</s></span>';k++;});
+    b.innerHTML=out+'</span>';
+    new IntersectionObserver(function(es,o){if(es[es.length-1].isIntersecting){b.classList.add('go');o.disconnect();}},{threshold:.7,rootMargin:'0px 0px -12% 0px'}).observe(b);
+  });
 
   // tonton drama: player rasmi TikTok dalam page; kalau gagal, link biasa ke TikTok
   var tt=root.querySelector('.play[data-tt]');
